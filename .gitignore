@@ -2,3 +2,5 @@ plugins/ix-vanguard/
 plugins/ix-vanguard-gamemaster/
 /entities/weapons_backup
 *.pyc
+
+database.yml
